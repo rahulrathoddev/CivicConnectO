@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CivicConnect – AI-Powered Community Issue Reporting and Resolution Tracking System
 
 CivicConnect is a full-stack Next.js (App Router) web application that enables citizens to report neighborhood civic problems and helps municipal administrators track, triage, and resolve them efficiently.
@@ -51,3 +52,7 @@ CivicConnect is a full-stack Next.js (App Router) web application that enables c
 
 - **Citizen Account:** `citizen@civicconnect.com` / `Citizen@123`
 - **Admin Account:** `admin@civicconnect.gov` / `Admin@123`
+=======
+# CivicConnectO
+AI-powered community issue reporting and tracking platform that connects citizens with administrators to report, manage, and resolve public issues using Google Gemini AI.
+>>>>>>> e29ada97f7bd8dc96bded0fac823c11f7cbe6b1c
